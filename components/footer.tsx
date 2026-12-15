@@ -6,7 +6,7 @@ import { useTranslation } from '@/stores/ui-store';
 export default function Footer() {
   const t = useTranslation();
   return (
-    <footer className="mt-32 pb-10 text-center text-stone-400 dark:text-stone-400 text-sm">
+    <footer className="mt-20 pb-8 text-center text-stone-400 dark:text-stone-400 text-xs">
       <div className="flex justify-center space-x-8 mb-6">
         <a href="https://github.com/cyhinverse" aria-label="GitHub Profile" className="hover:text-jade transition-colors transform hover:scale-110 duration-300">
           <Github size={20} strokeWidth={1.5} />

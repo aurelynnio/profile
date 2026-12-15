@@ -24,9 +24,9 @@ export default function Navbar() {
     path === '/' ? pathname === '/' : pathname.startsWith(path);
 
   return (
-    <div className="fixed top-6 w-full z-50 flex justify-center pointer-events-none px-4">
+    <div className="fixed top-5 w-full z-50 flex justify-center pointer-events-none px-4">
       <nav
-        className="pointer-events-auto flex items-center gap-1 p-1.5 rounded-full bg-[#f0e7db]/25 dark:bg-[#202023]/80 backdrop-blur-md border border-white/20 dark:border-white/10 ring-1 ring-black/5 dark:ring-white/5 transition-colors duration-500 max-w-full overflow-hidden"
+        className="pointer-events-auto flex items-center gap-0.5 p-1 rounded-full bg-[#f0e7db]/25 dark:bg-[#191715]/85 backdrop-blur-md border border-white/20 dark:border-[#2e2a25] ring-1 ring-black/5 dark:ring-white/[0.03] dark:shadow-[0_8px_30px_rgba(0,0,0,0.45)] transition-colors duration-500 max-w-full overflow-hidden"
         style={{ transform: 'translateZ(0)', contain: 'layout style' }}
       >
         <div className="flex items-center">
@@ -37,17 +37,17 @@ export default function Navbar() {
                 key={item.path}
                 href={item.path}
                 className={clsx(
-                  'relative px-3 md:px-4 py-2 rounded-full text-xs md:text-sm font-medium transition-all duration-300 whitespace-nowrap',
+                  'relative px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-300 whitespace-nowrap',
                   isActive
-                    ? 'text-cinnabar dark:text-cinnabar-light font-serif font-bold'
-                    : 'text-stone-500 dark:text-stone-300 hover:text-ink dark:hover:text-stone-100 font-serif',
+                    ? 'text-cinnabar dark:text-[#df7265] font-serif font-bold'
+                    : 'text-stone-500 dark:text-[#a89f93] hover:text-ink dark:hover:text-[#f2ece4] font-serif',
                 )}
               >
                 {t(item.labelKey)}
                 {isActive && (
                   <motion.div
                     layoutId="navbar-bg"
-                    className="absolute inset-0 bg-stone-100 dark:bg-stone-800 rounded-full border border-stone-200 dark:border-stone-700 z-[-1]"
+                    className="absolute inset-0 bg-stone-100 dark:bg-[#26231f] rounded-full border border-stone-200 dark:border-[#38332d] z-[-1]"
                     transition={{ type: 'spring', bounce: 0.2, duration: 0.6 }}
                   />
                 )}
@@ -56,15 +56,15 @@ export default function Navbar() {
           })}
         </div>
 
-        <div className="w-px h-4 bg-stone-300 dark:bg-stone-700 mx-1 shrink-0" />
+        <div className="w-px h-4 bg-stone-300 dark:bg-[#2e2a25] mx-1 shrink-0" />
 
-        <div className="flex items-center gap-1 pr-1 shrink-0">
+        <div className="flex items-center gap-1 pr-0.5 shrink-0">
           <button
             onClick={toggleLanguage}
-            className="w-8 h-8 md:w-9 md:h-9 flex items-center justify-center rounded-full text-stone-500 dark:text-stone-300 hover:bg-stone-200/50 dark:hover:bg-stone-700/50 transition-colors"
+            className="w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center rounded-full text-stone-500 dark:text-[#a89f93] hover:bg-stone-200/50 dark:hover:bg-[#26231f] dark:hover:text-[#f2ece4] transition-colors"
             aria-label="Switch Language"
           >
-            <span className="font-serif font-bold text-xs md:text-sm pt-0.5">
+            <span className="font-serif font-bold text-xs pt-0.5">
               {language === 'en' ? 'EN' : '中'}
             </span>
           </button>

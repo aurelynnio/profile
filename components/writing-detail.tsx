@@ -27,11 +27,11 @@ export default function PostDetail({ post }: PostDetailProps) {
 
       <article>
         <Section delay={0.1}>
-          <div className="text-center mb-12 max-w-2xl mx-auto">
-            <h1 className="text-3xl md:text-4xl font-serif font-bold text-ink dark:text-stone-100 mb-6 leading-tight">
+          <div className="text-center mb-10 max-w-2xl mx-auto">
+            <h1 className="text-2xl md:text-3xl font-serif font-bold text-ink dark:text-stone-100 mb-4 leading-tight">
               {post.title[language]}
             </h1>
-            <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-stone-500 dark:text-stone-300 font-mono mb-8">
+            <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-stone-500 dark:text-stone-300 font-mono mb-6">
               <span className="flex items-center gap-2">
                 <Calendar size={14} /> {format(new Date(post.date), 'MMMM dd, yyyy')}
               </span>
@@ -45,7 +45,7 @@ export default function PostDetail({ post }: PostDetailProps) {
         </Section>
 
         <Section delay={0.2}>
-          <div className="surface-card mx-auto max-w-2xl p-5 md:p-12">
+          <div className="surface-card mx-auto max-w-2xl p-5 md:p-8">
             <MarkdownRenderer content={post.body[language]} />
             <div className="mt-16 pt-8 border-t border-stone-100 dark:border-stone-700 text-center font-serif italic text-stone-400">
               ***

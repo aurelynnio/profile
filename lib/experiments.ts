@@ -151,18 +151,18 @@ const results = useMemo(
       duration: '~1 week',
     },
     description: {
-      en: 'A three-column social layout that became the visual core of Yibu: icon-only sidebar, tabbed feed with a compose box, and a right rail for trending and suggestions. Specced dark-first; every surface defined before any light-mode class existed.',
-      zh: '一个三栏社交布局，后来成了 Yibu 的视觉核心：纯图标侧边栏、带发帖框的标签页信息流，以及放热榜与推荐的右栏。暗色优先设计——在任何一个亮色 class 存在之前，每一块表面都已定义完毕。',
+      en: 'A three-column social layout that became the visual core of PulseFeed: icon-only sidebar, tabbed feed with a compose box, and a right rail for trending and suggestions. Specced dark-first; every surface defined before any light-mode class existed.',
+      zh: '一个三栏社交布局，后来成了 PulseFeed 的视觉核心：纯图标侧边栏、带发帖框的标签页信息流，以及放热榜与推荐的右栏。暗色优先设计——在任何一个亮色 class 存在之前，每一块表面都已定义完毕。',
     },
     body: {
-      en: `The layout experiment behind **Yibu**'s feed. Three columns, one rule: **the middle column is the product; the side columns must never out-shout it.**
+      en: `The layout experiment behind **PulseFeed**'s feed. Three columns, one rule: **the middle column is the product; the side columns must never out-shout it.**
 
 **The tab bar is a query key.** \`For You\` / \`Following\` / \`Latest\` are different queries with different cursors, not local UI state — switching tabs is a fetch, so back-button and URL state work for free.
 
 **Empty states are designed, not leftover.** "You've seen all posts", "No suggestions" — these were specced before any real data existed. A feed that knows how to end feels finished; a feed that breaks feels broken.
 
 **The one inverted surface.** The premium card is the only white element in the whole dark layout. On purpose: a single contrast event reads as an offer; a dozen read as noise.`,
-      zh: `这是 **Yibu** 信息流背后的布局实验。三栏，一条规则：**中间栏才是产品；侧栏绝不能抢它的戏。**
+      zh: `这是 **PulseFeed** 信息流背后的布局实验。三栏，一条规则：**中间栏才是产品；侧栏绝不能抢它的戏。**
 
 **标签栏就是一个查询键。** \`为你推荐\` / \`关注\` / \`最新\` 是携带不同游标的不同查询，而不是本地 UI 状态——切换标签就是一次拉取，所以返回按钮和 URL 状态都白赚到了。
 
@@ -194,8 +194,8 @@ const results = useMemo(
       duration: '~2 weeks',
     },
     description: {
-      en: 'The deep-search experiment that grew into VietRailway’s search page: station, carriage, seat class, seat type, and price ceiling on one form, with "clear filters", "my tickets", and sort — plus a results card that explains its own price.',
-      zh: '这个深度搜索实验后来长成了 VietRailway 的搜索页：站点、车厢、席别、席位类型与价格上限放在同一个表单里，还有"清除筛选"、"我的车票"与排序——以及一张会解释自己价格的结果卡。',
+      en: 'The deep-search experiment that grew into RailFlow’s search page: station, carriage, seat class, seat type, and price ceiling on one form, with "clear filters", "my tickets", and sort — plus a results card that explains its own price.',
+      zh: '这个深度搜索实验后来长成了 RailFlow 的搜索页：站点、车厢、席别、席位类型与价格上限放在同一个表单里，还有"清除筛选"、"我的车票"与排序——以及一张会解释自己价格的结果卡。',
     },
     body: {
       en: `The form that forced a schema. Eight fields can be combined 8! ways — the backend could not special-case each one, so the query had to be **built**, not written:

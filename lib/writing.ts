@@ -15,8 +15,8 @@ export const writing: Post[] = [
     tags: ['Architecture', 'Next.js', 'TypeScript'],
     relatedProject: 'ecommerce-platform',
     summary: {
-      en: 'How Nantian stays coherent as the feature list grows: presentation, domain, and data layers — and why the boundary between them is the actual deliverable.',
-      zh: 'Nantian 在功能清单不断膨胀时如何保持内聚：表示层、领域层与数据层——以及为什么它们之间的边界才是真正的交付物。',
+      en: 'How ShopSphere stays coherent as the feature list grows: presentation, domain, and data layers — and why the boundary between them is the actual deliverable.',
+      zh: 'ShopSphere 在功能清单不断膨胀时如何保持内聚：表示层、领域层与数据层——以及为什么它们之间的边界才是真正的交付物。',
     },
     body: {
       en: `![Layer diagram](/images/uploads/clean-architecture.jpg)
@@ -85,8 +85,8 @@ export function isEligibleForVoucher(
     tags: ['Database', 'PostgreSQL', 'Architecture'],
     relatedProject: 'vietrailway-ticketing-platform',
     summary: {
-      en: 'Why VietRailway uses Postgres with row-level locks for seat availability, where a document store would have been simpler, and the one query that settled the argument.',
-      zh: '为什么 VietRailway 用带行锁的 Postgres 处理余座、文档型数据库在哪里会更简单，以及一锤定音的那条查询。',
+      en: 'Why RailFlow uses Postgres with row-level locks for seat availability, where a document store would have been simpler, and the one query that settled the argument.',
+      zh: '为什么 RailFlow 用带行锁的 Postgres 处理余座、文档型数据库在哪里会更简单，以及一锤定音的那条查询。',
     },
     body: {
       en: `![SQL vs NoSQL](/images/uploads/sql-vs-nosql.jpg)

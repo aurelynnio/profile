@@ -31,10 +31,10 @@ const ExperimentCard: React.FC<{
         )}
       </div>
       <div className="text-center px-2">
-        <h4 className="mt-3 text-xl font-serif font-bold text-ink dark:text-stone-100 group-hover:text-jade transition-colors">
+        <h4 className="mt-2 text-base md:text-lg font-serif font-bold text-ink dark:text-stone-100 group-hover:text-jade transition-colors">
           {experiment.title}
         </h4>
-        <p className="text-base text-stone-600 dark:text-stone-300 font-light mt-1 line-clamp-2">
+        <p className="text-xs md:text-sm text-stone-600 dark:text-stone-300 font-light mt-1 line-clamp-2">
           {experiment.subtitle[language]}
         </p>
         {experiment.experiment && (

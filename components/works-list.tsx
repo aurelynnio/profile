@@ -28,13 +28,13 @@ const WorkRow: React.FC<{
         />
       </div>
       <div className="grow p-5 md:p-6 flex flex-col">
-        <h4 className="text-xl font-serif font-bold text-ink dark:text-stone-100 group-hover:text-jade transition-colors">
+        <h4 className="text-base md:text-lg font-serif font-bold text-ink dark:text-stone-100 group-hover:text-jade transition-colors">
           {work.title}
         </h4>
-        <p className="text-base text-stone-600 dark:text-stone-300 font-light mt-1.5 leading-relaxed">
+        <p className="text-sm text-stone-600 dark:text-stone-300 font-light mt-1.5 leading-relaxed">
           {work.subtitle[language]}
         </p>
-        <p className="text-sm text-stone-500 dark:text-stone-400 font-light mt-3 line-clamp-3 leading-relaxed">
+        <p className="text-xs text-stone-500 dark:text-stone-400 font-light mt-2.5 line-clamp-3 leading-relaxed">
           {work.description[language]}
         </p>
         {work.tags.length > 0 && (

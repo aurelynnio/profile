@@ -35,13 +35,13 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
   return (
     <div className="pb-20">
       <Section>
-        <div className="flex items-center gap-1.5 mb-8 text-sm font-medium">
+        <div className="flex items-center gap-1.5 mb-6 text-xs font-medium">
           <Link href={backHref} className="button-secondary group">
-            <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
+            <ArrowLeft size={14} className="group-hover:-translate-x-1 transition-transform" />
             {backLabel}
           </Link>
           <span className="text-stone-400 dark:text-stone-500 opacity-50 dark:opacity-70 px-1">&gt;</span>
-          <h1 className="text-xl font-bold text-ink dark:text-stone-100 truncate">
+          <h1 className="text-base md:text-lg font-bold text-ink dark:text-stone-100 truncate">
             {project.title}
           </h1>
           <span className="bg-stone-200/50 dark:bg-stone-800 text-stone-600 dark:text-stone-300 px-1.5 py-0.5 rounded text-[10px] font-mono ml-1">
@@ -86,7 +86,7 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
               </span>
             ))}
           </div>
-          <p className="text-lg text-stone-700 dark:text-stone-300 font-light leading-relaxed mb-8 max-w-3xl">
+          <p className="text-sm md:text-base text-stone-700 dark:text-stone-300 font-light leading-relaxed mb-6 max-w-3xl">
             {project.description[language]}
           </p>
 

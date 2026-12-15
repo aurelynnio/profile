@@ -13,15 +13,15 @@ const PostItem: React.FC<{ post: Post }> = ({ post }) => {
 
   return (
     <Link href={`/writing/${post.slug}`} className="block group cursor-pointer mb-8 md:mb-10">
-      <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-        <h4 className="text-lg md:text-xl font-serif font-bold text-ink dark:text-stone-100 group-hover:text-jade transition-colors group-hover:underline decoration-1 underline-offset-4">
+      <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-1.5">
+        <h4 className="text-base md:text-lg font-serif font-bold text-ink dark:text-stone-100 group-hover:text-jade transition-colors group-hover:underline decoration-1 underline-offset-4">
           {post.title[language]}
         </h4>
         <span className="text-xs font-mono text-stone-400 dark:text-stone-300 shrink-0 sm:ml-4 mt-1 sm:mt-0">
           {format(new Date(post.date), 'yyyy-MM-dd')}
         </span>
       </div>
-      <p className="text-stone-600 dark:text-stone-300 text-base font-light line-clamp-2 leading-relaxed">
+      <p className="text-stone-600 dark:text-stone-300 text-xs md:text-sm font-light line-clamp-2 leading-relaxed">
         {post.summary[language]}
       </p>
       {post.tags.length > 0 && (

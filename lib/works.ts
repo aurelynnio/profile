@@ -10,7 +10,7 @@ export const works: Project[] = [
   {
     slug: 'ecommerce-platform',
     kind: 'work',
-    title: 'Aura Commerce — E-commerce Marketplace',
+    title: 'ShopSphere — E-commerce Marketplace',
     subtitle: {
       en: 'A multi-vendor marketplace for the Vietnamese market: storefront, seller portal and admin console on one catalogue.',
       zh: '面向越南市场的多商家电商平台：前台商城、商家端与运营后台共用同一套商品目录。',
@@ -28,13 +28,13 @@ export const works: Project[] = [
       'Next.js 16 · React 19 · TypeScript · Redux Toolkit · TanStack Query · Tailwind CSS · Express 5 · MongoDB · Redis · RabbitMQ · Socket.IO · VNPay · Mistral AI',
     tags: ['E-commerce', 'Marketplace', 'Event-driven', 'Full-stack'],
     description: {
-      en: 'A Shopee-style marketplace serving the Vietnamese shopper, originally branded Nantian 南天: a storefront with flash sales and vouchers, a seller portal for shops, and an admin console covering 856 products, orders, permissions and banners. Express + MongoDB behind Next.js, with Redis, RabbitMQ workers and Socket.IO carrying the realtime parts.',
-      zh: '面向越南消费者的 Shopee 风格电商平台（早期品牌为南天 Nantian）：带限时秒杀与优惠券的前台商城、商家端店铺后台，以及覆盖 856 个商品、订单、权限与横幅位的运营后台。Next.js 之后是 Express + MongoDB，实时部分由 Redis、RabbitMQ 工作进程与 Socket.IO 承担。',
+      en: 'A Shopee-style multi-vendor marketplace serving Vietnamese shoppers: a storefront with flash sales and vouchers, a seller portal for shops, and an admin console covering 856 products, orders, permissions and banners. Express + MongoDB behind Next.js, with Redis, RabbitMQ workers and Socket.IO carrying the realtime parts.',
+      zh: '面向越南消费者的多商家电商平台：带限时秒杀与优惠券的前台商城、商家端店铺后台，以及覆盖 856 个商品、订单、权限与横幅位的运营后台。Next.js 之后是 Express + MongoDB，实时部分由 Redis、RabbitMQ 工作进程与 Socket.IO 承担。',
     },
     body: {
       en: `## The product
 
-**Aura Commerce** — the marketplace that started life as **Nantian 南天** — is a multi-vendor shop: buyers browse a catalogue of 856 products, sellers run their own storefront, and operators manage the whole system from one admin console. Three surfaces, one codebase, one catalogue.
+**ShopSphere** is a multi-vendor marketplace: buyers browse a catalogue of 856 products, sellers run their own storefront, and operators manage the whole system from one admin console. Three surfaces, one codebase, one catalogue.
 
 ## Flash sales are a data problem
 
@@ -67,7 +67,7 @@ Mistral (through LangChain) does two jobs: a shopping assistant that answers pro
 Every screen below was captured from the running app — Express 5 on MongoDB Atlas, Redis, RabbitMQ, and the Next.js client.`,
       zh: `## 产品
 
-**Aura Commerce**——最初以 **南天 Nantian** 之名起步的电商平台——是一个多商家商城：买家浏览 856 个商品的目录，商家经营自己的店铺，运营人员在一个后台里管理整个系统。三个界面、一套代码、一份商品目录。
+**ShopSphere** 是一个多商家电商平台：买家浏览 856 个商品的目录，商家经营自己的店铺，运营人员在一个后台里管理整个系统。三个界面、一套代码、一份商品目录。
 
 ## 秒杀是一个数据问题
 
@@ -428,7 +428,7 @@ Mistral（经 LangChain）承担两件事：回答商品问题的导购助手，
   {
     slug: 'vietrailway-ticketing-platform',
     kind: 'work',
-    title: 'Mekong Line — Railway Ticketing Platform',
+    title: 'RailFlow — Railway Ticketing Platform',
     subtitle: {
       en: 'Book seats on Vietnam’s North–South railway, hold them for ten minutes, pay with VNPay, and board with a QR e-ticket.',
       zh: '预订越南南北铁路车票：锁座十分钟、VNPay 支付、凭二维码电子票上车。',
@@ -452,7 +452,7 @@ Mistral（经 LangChain）承担两件事：回答商品问题的导购助手，
     body: {
       en: `## The product
 
-**Mekong Line** sells seats on Vietnam's Bắc – Trung – Nam corridor. Two surfaces share one design system: a passenger storefront (search → seat map → booking wizard → VNPay → QR e-ticket) and an operations console for trip inventory, orders, payments, vouchers and users.
+**RailFlow** sells seats on Vietnam's Bắc – Trung – Nam corridor. Two surfaces share one design system: a passenger storefront (search → seat map → booking wizard → VNPay → QR e-ticket) and an operations console for trip inventory, orders, payments, vouchers and users.
 
 ## Six services, one gateway
 
@@ -496,7 +496,7 @@ Double-clicks and retries hit a unique \`idempotency_key\` on the order. A repla
 Every screen was captured from the running stack — Docker infrastructure, six services, and the Next.js client — not a mockup.`,
       zh: `## 产品
 
-**Mekong Line** 售卖越南南北走廊的车票。两个界面共用一套设计系统：面向乘客的前台（搜索 → 选座 → 预订向导 → VNPay → 二维码电子票），以及面向运营的后台（车次库存、订单、支付、优惠券、用户）。
+**RailFlow** 售卖越南南北走廊的车票。两个界面共用一套设计系统：面向乘客的前台（搜索 → 选座 → 预订向导 → VNPay → 二维码电子票），以及面向运营的后台（车次库存、订单、支付、优惠券、用户）。
 
 ## 六个服务，一个网关
 
@@ -887,7 +887,7 @@ await this.prisma.$transaction(async (tx) => {
   {
     slug: 'yibu-app',
     kind: 'work',
-    title: 'Yibu 一步 — Social Platform',
+    title: 'PulseFeed — Social Platform',
     subtitle: {
       en: 'A Twitter-style microblogging platform — profiles, posts, follows, and a dark-first feed.',
       zh: 'Twitter 风格微博客平台——个人主页、动态、关注，以及暗色优先的信息流。',
@@ -910,7 +910,7 @@ await this.prisma.$transaction(async (tx) => {
     body: {
       en: `## The idea
 
-**Yibu** ("one step") is a microblogging platform: post a thought, follow people, scroll a timeline. The familiar grammar — because the point is the product work around it, not the format.
+**PulseFeed** is a microblogging platform: post a thought, follow people, scroll a timeline. The familiar grammar — because the point is the product work around it, not the format.
 
 ## A feed is a pipeline
 
@@ -934,7 +934,7 @@ The default theme is dark. Every card, badge, and input was specced in dark mode
 The sign-in page is two panels: the brand story on black, the form on white. It was the first place I put real design intent — and the last place I'd cut it. Login flows are a portfolio's most-read page; they deserve the budget.`,
       zh: `## 点子
 
-**一步**是一个微博客平台：发布想法、关注他人、刷时间线。语法是熟悉的——因为重点在于围绕它的产品工作，而不是格式本身。
+**PulseFeed** 是一个微博客平台：发布想法、关注他人、刷时间线。语法是熟悉的——因为重点在于围绕它的产品工作，而不是格式本身。
 
 ## 信息流是一条管线
 

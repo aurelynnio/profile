@@ -18,7 +18,7 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={toggleTheme}
-      className="relative p-2 rounded-full text-stone-500 dark:text-stone-300 hover:bg-stone-200/50 dark:hover:bg-stone-700/50 transition-colors"
+      className="relative p-1.5 rounded-full text-stone-500 dark:text-stone-300 hover:bg-stone-200/50 dark:hover:bg-stone-700/50 transition-colors"
       aria-label="Toggle theme"
     >
       {mounted ? (
@@ -31,14 +31,14 @@ export default function ThemeToggle() {
             transition={{ duration: 0.2 }}
           >
             {theme === 'light' ? (
-              <Sun size={18} className="text-orange-400" />
+              <Sun size={16} className="text-orange-400" />
             ) : (
-              <Moon size={18} className="text-indigo-300" />
+              <Moon size={16} className="text-indigo-300" />
             )}
           </motion.div>
         </AnimatePresence>
       ) : (
-        <Sun size={18} />
+        <Sun size={16} />
       )}
     </button>
   );

@@ -67,7 +67,7 @@ const ScholarRock: React.FC = () => {
   return (
     <div
       ref={containerRef}
-      className="w-full max-w-[600px] h-[400px] mx-auto overflow-hidden rounded-3xl border border-stone-200/50 dark:border-stone-800/30 bg-stone-100/5 dark:bg-stone-900/10 backdrop-blur-sm shadow-xl transition-all duration-500 relative group"
+      className="w-full h-full mx-auto overflow-hidden rounded-2xl border border-stone-200/80 dark:border-[#2c2824] bg-white/40 dark:bg-[#191715] backdrop-blur-sm shadow-sm dark:shadow-[inset_0_1px_0_0_rgba(255,248,238,0.04),0_12px_32px_rgba(0,0,0,0.35)] transition-all duration-500 relative group"
     >
       <Canvas
         shadows
